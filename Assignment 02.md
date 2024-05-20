@@ -1,22 +1,17 @@
 # CP1295 Advanced JavaScript – Assignment 02 – 3%
 
-## Contents
+>:information_source: [completed assignment](https://github.com/Parker-Wallace/CP1295/tree/main/Assignments/A2) 
 
-[A. Brief Description](#a-brief-description)
-
-[B. Initial ### Page](#b-initial--page)
-
-[C. Process Cargo Button](#c-process-cargo-button)
-
-[D. Cargo Processing Form](#d-cargo-processing-form)
-
-[E. Processing of the Data](#e-processing-of-the-data)
-
-[F. Submission Reqirements](#f-submission-reqirements)
-
-[G. Code Requirements](#g-code-requirements)
-
-[H. Grading Rubric](#h-grading-rubric)
+|Contents|
+|---|
+|[A. Brief Description](#a-brief-description)|
+|[B. Initial ### Page](#b-initial--page)|
+|[C. Process Cargo Button](#c-process-cargo-button)|
+|[D. Cargo Processing Form](#d-cargo-processing-form)|
+|[E. Processing of the Data](#e-processing-of-the-data)|
+|[F. Submission Reqirements](#f-submission-reqirements)|
+|[G. Code Requirements](#g-code-requirements)|
+|[H. Grading Rubric](#h-grading-rubric)|
 
 ## A. Brief Description
 
@@ -95,7 +90,7 @@ The Total Weight (of the Cargo) plus the empty weight of the BoxCar cannot excee
 
 Cargo processing component of the ### Page has three active fields.
 
-![alt text](Examples/image-1.png)
+![alt text](image-1-2.png)
 
 The fields are filled out then ‘Process Cargo’ is clicked to activate the processing of the data by calling a javaScript ‘process_cargo.js’.
 
@@ -119,7 +114,7 @@ After the entering of each set, click on ‘Process Cargo’.  This will call �
 
 ## E. Processing of the Data
 
-![alt text](Examples/image-2.png)
+![alt text](image-2-1.png)
 
 1. Cargo Status
 
@@ -183,7 +178,7 @@ Screen shot showing attempt to enter Cargo with 99,000 kg including the alert me
 
 ### Page 8
 
-Copy and paste the code for your CSS documents. (Not screen shots) 
+Copy and paste the code for your CSS documents. (Not screen shots)
 
 ### Page 9 (or next blank ### Page thereafter)
 
@@ -222,7 +217,6 @@ Exclusions
 
         - jQuery selector.
 
-
 ## H. Grading Rubric
 
 To maximize your grade be sure to consider the Grading Rubric as part of the of list of requirements.
@@ -239,7 +233,7 @@ Items missed are marks that you will not receive.
 |C1      |Box Car ID / Text Field RO default set BX500 |2 |
 |C2      |Empty Weight set to  15000 RO| 4|
 |       |Max Weight set to 15000 RO| |
-C3 |Current Weight NOT set. |4|
+|C3 |Current Weight NOT set. |4|
 ||Value will be set of DOM event listener ||
 |C4| Process Box Car Non-Functional Button  |1 |
 |C5 |Reset Form Non-Functional Button |1   |
