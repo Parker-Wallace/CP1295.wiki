@@ -5,7 +5,7 @@
 |Contents|
 |---|
 |[A. Brief Description](#a-brief-description)|
-|[B. Initial ### Page](#b-initial--page)|
+|[B. Initial page](#b-initial--page)|
 |[C. Process Cargo Button](#c-process-cargo-button)|
 |[D. Cargo Processing Form](#d-cargo-processing-form)|
 |[E. Processing of the Data](#e-processing-of-the-data)|
@@ -30,11 +30,11 @@ The Data Management group wishes to have some basic error checking to include em
 
 The Cargo Management Team wishes to keep track of the cargo one it has arrived at the cargo depot. The cargo will be placed in the box car if possible. If the addition a any piece of cargo will cause the boxcar to exeed it maximum allowable weight, then the cargo will be placed into the warehouse and will be placed into the next boxcar that is available.
 
-## B. Initial ### Page
+## B. Initial page
 
 ![alt text](image.png)
 
-Initial ### Page will contain only two forms.
+Initial page will contain only two forms.
 
 1. BoxCar form with four text fields and labels as shown here and 2 non functional buttons.  
     1. BoxCar ID: Fixed Text BX500  **readonly**
@@ -88,7 +88,7 @@ The Total Weight (of the Cargo) plus the empty weight of the BoxCar cannot excee
 
 ## D. Cargo Processing Form
 
-Cargo processing component of the ### Page has three active fields.
+Cargo processing component of the page has three active fields.
 
 ![alt text](image-1-2.png)
 
@@ -134,13 +134,13 @@ After the entering of each set, click on ‘Process Cargo’.  This will call �
 
     4. The ‘Total Weight’ in the Box Car form is updated as the cargo data is entered.
 
-Technique to adding in the table data to the ### Page is unrestricted for this assignment.
+Technique to adding in the table data to the page is unrestricted for this assignment.
 
 ## F. Submission Reqirements
 
 1. Generate a word document called Assignment 02 – Your name and student number.
 
-### Page 1
+**page 1**
 
 1. Add Course Number  
 
@@ -148,43 +148,42 @@ Technique to adding in the table data to the ### Page is unrestricted for this a
 
 3. Your Student Number
 
-### Page 2
+**page 2**
 
 Screen Shot of initial FORM prior to any data entry
 
-### Page 3
+**page 3**
 
 Screen Shot of FIRST data entry after ‘Process Cargo’ button pressed.
 
 Expect to observe 1 row of output with correct Total Cargo Weight calculations posted to output and to Box Car form for Total Weight.
 
-### Page 4
+**page 4**
 
 Screen shot of LAST data entry after ‘Process Cargo’ button pressed.
 
 Expect to observe 5 rows of output with correct Total Cargo Weight calculations posted to output and to Box Car form for Total Weight.
 
-### Page 5
+**page 5**
 
 Screen shot showing a Blank Field situation with the alert message.
 
-### Page 6
-
+**page 6**
 Screen shot shown Non Numeric situation for cargo weight field with alert message.
 
-### Page 7
+**page 7**
 
 Screen shot showing attempt to enter Cargo with 99,000 kg including the alert message.
 
-### Page 8
+**page 8**
 
 Copy and paste the code for your CSS documents. (Not screen shots)
 
-### Page 9 (or next blank ### Page thereafter)
+**page 9 (or next blank page thereafter)**
 
 Copy and paste the code for your index.html (Not screen shots)
 
-### Page 10 (or next blank ### Page thereafter)
+**page 10 (or next blank page thereafter)**
 
 Copy and paste the code for ‘process_cargo.js’
 
@@ -225,7 +224,7 @@ Items missed are marks that you will not receive.
 
 | Item  | Requirement| value |
 |--------|---|----|
-|A       | Name, Student #, Assignment # on ### Page 1 |2|
+|A       | Name, Student #, Assignment # on page 1 |2|
 ||||
 |B1      | HTML file contained Box Car Form new Field Max Weight| 2|
 |B2      | HTML file contained Process Cargo Form |2|

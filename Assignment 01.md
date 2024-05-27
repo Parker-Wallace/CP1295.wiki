@@ -140,17 +140,17 @@ Technique to adding in the table data to the page is unrestricted for this assig
 
 1. Generate a word document called Assignment 01 – Your name and student number.
 
-### Page 1
+**Page 1**
 
 1. Add Course Number  
 2. Your Name
 3. Your Student Number
 
-### Page 2
+**Page 2**
 
 Screen Shot of initial FORM prior to any data entry
 
-### Page 3
+**Page 3**
 
 Screen Shot of FIRST data entry after ‘Process Cargo’ button pressed.
 Expect to observe 1 row of output with correct Total Cargo Weight calculations posted to output and to Box Car form for Total Weight.
@@ -165,7 +165,7 @@ Expect to observe 1 row of output with correct Total Cargo Weight calculations p
 }
 ```
 
-### Page 4
+**Page 4**
 
 Screen shot of LAST data entry after ‘Process Cargo’ button pressed.
 
@@ -197,15 +197,15 @@ Expect to observe 5 rows of output with correct Total Cargo Weight calculations 
 }
 ```
 
-### Page 5
+**Page 5**
 
 Copy and paste the code for your [CSS](https://github.com/Parker-Wallace/CP1295/blob/main/Assignments/A1/style.css) documents.
 
-### Page 6 (or next blank page thereafter)
+**Page 6 (or next blank page thereafter)**
 
 Copy and paste the code for your [index.html](https://github.com/Parker-Wallace/CP1295/blob/main/Assignments/A1/Index.html)
 
-### Page 7 (or next blank page thereafter)
+**Page 7 (or next blank page thereafter)**
 
 Copy and paste the code for [process_cargo.js](https://github.com/Parker-Wallace/CP1295/blob/main/Assignments/A1/process_cargo.js)
 
